@@ -5,8 +5,8 @@ manifest_path = Path("android/app/src/main/AndroidManifest.xml")
 content = manifest_path.read_text(encoding="utf-8")
 
 content = content.replace(
-    'android:label="metro_student_app"',
-    'android:label="مكتبة مترو"',
+    'android:label="metro_admin_app"',
+    'android:label="إدارة مكتبة مترو"',
 )
 
 if "android.permission.INTERNET" not in content:
@@ -31,7 +31,6 @@ if "<queries>" not in content:
 manifest_path.write_text(content, encoding="utf-8")
 print("Updated AndroidManifest.xml successfully.")
 
-# Copy custom Metro launcher icons into android mipmap folders
 icons_src_root = Path("assets/android_icons")
 res_root = Path("android/app/src/main/res")
 if icons_src_root.exists():

@@ -1,5 +1,5 @@
-name: metro_student_app
-description: تطبيق الطالب لمنظومة مكتبة مترو الرقمية
+name: metro_admin_app
+description: تطبيق إدارة منظومة مكتبة مترو الرقمية
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  http: ^1.2.2
   image_picker: ^1.1.2
   shared_preferences: ^2.3.3
   url_launcher: ^6.3.1

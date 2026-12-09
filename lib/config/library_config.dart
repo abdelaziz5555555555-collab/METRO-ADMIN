@@ -1,18 +1,15 @@
 import 'package:flutter/material.dart';
 
-/// إعدادات مكتبة مترو وألوان الهوية (70% زيتي - 20% أبيض وبيج - 10% برتقالي)
 class LibraryConfig {
   static const String libraryName = 'مكتبة مترو';
   static const String librarySubtitle = 'METRO PRINTING CENTER';
+  static const String currentAppVersion = '2.0.0';
 
-  /// رقم فودافون كاش الخاص بالمكتبة
-  static const String vodafoneCashNumber = '01015055912';
+  static const String defaultVodafoneCash = '01015055912';
+  static const String defaultWhatsApp = '201015055912';
 
-  /// رقم واتساب المكتبة بالصيغة الدولية بدون +
-  static const String libraryWhatsAppInternational = '201015055912';
-
-  /// عنوان المكتبة للاستلام
-  static const String libraryAddress = 'مقر مكتبة مترو الرئيسي';
+  static const String supabaseUrl = 'https://jojocwrmzikbuutwaqxf.supabase.co';
+  static const String supabaseKey = 'sb_publishable_Xk4_4kScVq6a5rIG8qf-kQ_vDNSPsdi';
 
   // 70% زيتي (Olive Green)
   static const Color oliveDark = Color(0xFF2B3A29);
